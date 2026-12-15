@@ -23,3 +23,4 @@ Notes
 - The AI recipe chef only works inside Claude. In this standalone copy it shows a friendly message;
   everything else works. To switch it on you would connect your own AI service.
 - The app can be wrapped into an Android APK later with a free tool such as PWABuilder.
+Trigger Cloudflare deployment
