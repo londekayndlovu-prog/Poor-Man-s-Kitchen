@@ -27,7 +27,14 @@ export default {
     }
 
     if (request.method === "GET" && url.pathname === "/") {
-      return reply({ service: "Poor Man's Kitchen AI relay", status: "online", endpoint: "POST /recipe" }, 200, origin);
+  return reply({
+    service: "Poor Man's Kitchen AI relay",
+    status: "online",
+    endpoint: "POST /recipe",
+    geminiKeyAvailable: Boolean(env.GEMINI_API_KEY)
+  , 200, origin);
+    }
+  
     }
 
     if (request.method !== "POST" || url.pathname !== "/recipe") {
